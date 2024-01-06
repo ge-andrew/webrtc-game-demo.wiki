@@ -2,9 +2,10 @@
 ## Game
 `game` - Object in charge of managing the game
 Data:
-* `GameState (object)`
-* `Map (object)`
-* `Players (object)`
+* `gameState` (object)
+* `map` (object)
+* `hostPlayer` (object)
+* `guestPlayer` (object)
 
 ## Player
 `player` - Object in charge of player values
@@ -28,7 +29,7 @@ Data:
 `tile` - in charge of holding data for individual tiles
 Data:
 * `isTraversable` (boolean) - can a unit move through here
-* `contents (unit || base)` - contains unit object or base object if occupied, else is contains null
+* `contents (object)` - contains unit object or base object if occupied, else is contains null
 
 ## Base
 `base` - object placed in tile to hold a player's base, units may be spawned from here
