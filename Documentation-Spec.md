@@ -13,7 +13,7 @@ Data:
 * `energy` (int)
 
 ## GameState
-`gameSate` - object in charge of game state
+`gameState` - object in charge of game state
 * `turn` (int)
 * `hostPlayerId` (string)
 * `guestPlayerId` (string)
