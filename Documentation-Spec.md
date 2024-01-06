@@ -1,21 +1,43 @@
 # Game
 ## Game
-`Game` - Object in charge of managing the game
+`game` - Object in charge of managing the game
 Data:
 * `GameState (object)`
 * `Map (object)`
 * `Players (object)`
 
-## Players
+## Player
+`player` - Object in charge of player values
+* `playerId` (string)
+* `isHost` (boolean)
+* `energy` (int)
 
+## GameState
+`gameSate` - object in charge of game state
+* `turn` (int)
+* `hostPlayerId` (string)
+* `guestPlayerId` (string)
+* `gameIsCompleted` (boolean)
 
 ## Map
-`Map` - in charge of managing the tile map
+`map` - object in charge of managing the tile map
 Data:
 * `tiles (tile[][])`
 
 ## Tile
-`Tile` - in charge of holding data for individual tiles
+`tile` - in charge of holding data for individual tiles
 Data:
-* `isTraversable` - can a unit move through here
-* `unit (unit)` - contains unit object if occupied
+* `isTraversable` (boolean) - can a unit move through here
+* `contents (unit || base)` - contains unit object or base object if occupied, else is contains null
+
+## Base
+`base` - object placed in tile to hold a player's base, units may be spawned from here
+Data:
+* `owner` (string) - the player id that the base belongs to
+* `health` (int) - the hitpoints remaining
+
+## Unit
+`unit` - object placed in tile to hold a player's unit
+Data:
+* `owner` (string) - the player id that the unit belongs to
+* `health` (integer) - the hitpoints remaining
